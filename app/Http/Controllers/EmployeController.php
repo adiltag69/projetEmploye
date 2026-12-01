@@ -23,7 +23,6 @@ class EmployeController extends Controller
     public function validEmploye(Request $request)
     {
         $employe = new Employe();
-        // Correction du bug : le champ radio s'appelle "civi" dans le formulaire (et non "civil")
         $employe->civilite = $request->input('civi');
         $employe->prenom = $request->input('prenom');
         $employe->nom = $request->input('nom');

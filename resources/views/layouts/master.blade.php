@@ -25,6 +25,13 @@ navigation">
                     <li class="nav-item">
                         <a class="nav-link" href="{{ url('/ajouterEmploye') }}">Ajouter</a>
                     </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="{{ url('/listerEquipes') }}">Lister Equipe</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="{{ url('/ajouterEquipe') }}">Ajouter Equipe</a>
+                        </li>
+
                 </ul>
             </div>
         </div>
